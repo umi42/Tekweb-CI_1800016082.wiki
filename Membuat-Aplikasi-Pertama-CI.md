@@ -1,5 +1,5 @@
 kita akan membuat Form Login dengan CI dimana kita mengunakan framework CodeIgniter. Aplikasi Form Login ini tersimpan di localhost yang dapat di buka dengan browser diantara Chrome, Mozila, dan lain-lain. berikut dokumentasikan langkah-langkahnya :
-1.  Persyaratan utama-nya yaitu instalasi CI-4.
+1.  Persyaratan utama-nya yaitu instalasi CI-4. 
 
     ![1](https://user-images.githubusercontent.com/62323789/86534796-9001cc00-bf05-11ea-966a-74303059a44b.png)
          
