@@ -9,7 +9,8 @@ kita akan membuat Form Login dengan CI dimana kita mengunakan framework CodeIgni
 
 
 2.  buatlah database praktikum dan table user di phpmyadmin
-    ![b](https://user-images.githubusercontent.com/62323789/86552215-8746df80-bf71-11ea-9c4d-710dc9f12168.png)
+    
+    ![b](https://user-images.githubusercontent.com/62323789/86552410-1eac3280-bf72-11ea-9875-dbaa86b0bbeb.png)
 
 
 3.   Tulislah perintah berikut-berikut ini :
