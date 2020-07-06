@@ -26,4 +26,4 @@ kita akan membuat Form Login dengan CI dimana kita mengunakan framework CodeIgni
 3.   Lalu hasilnya akan terlihat seperti di bawah ini 
 
      ![10](https://user-images.githubusercontent.com/62323789/86534813-b32c7b80-bf05-11ea-904a-d53bfe060352.png)
-     ![101](https://user-images.githubusercontent.com/62323789/86534817-b9225c80-bf05-11ea-8ecd-ec79a8fbec14.png)
+     ![a](https://user-images.githubusercontent.com/62323789/86552073-1ef7fe00-bf71-11ea-9791-bfeabe60e878.png)
